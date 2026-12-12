@@ -32,8 +32,7 @@ import { buildJql } from './jql.js'
 import { mapIssueToWorkItem, SEARCH_FIELDS, statusToStateInfo } from './mapping.js'
 
 export type JiraCloudCredentials =
-  | { readonly email: string; readonly apiToken: string }
-  | { readonly bearer: string }
+  { readonly email: string; readonly apiToken: string } | { readonly bearer: string }
 
 export interface JiraCloudWorkProviderOptions {
   /** Site subdomain (`mycompany`) or a full `https://mycompany.atlassian.net` URL. */

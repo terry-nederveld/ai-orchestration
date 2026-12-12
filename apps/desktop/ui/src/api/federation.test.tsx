@@ -34,6 +34,7 @@ function makeWait(id: string, runId: string): Record<string, unknown> {
 }
 
 function wrapperFor(entries: Parameters<typeof ConnectionProvider>[0]['initialEntries']) {
+  // biome-ignore lint/correctness/noComponentHookFactories: each renderHook call builds its wrapper once, so it is never redefined between renders
   return function Wrapper({ children }: { readonly children: ReactNode }): JSX.Element {
     return (
       <ConnectionProvider initialEntries={entries} pollMs={60_000}>

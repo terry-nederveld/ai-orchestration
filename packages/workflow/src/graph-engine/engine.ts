@@ -90,12 +90,7 @@ export interface GraphTickInput {
 }
 
 export type GraphRunStatus =
-  | 'running'
-  | 'waiting'
-  | 'completed'
-  | 'failed'
-  | 'blocked'
-  | 'cancelled'
+  'running' | 'waiting' | 'completed' | 'failed' | 'blocked' | 'cancelled'
 
 export interface GraphTickOutcome {
   readonly state: RunGraphState

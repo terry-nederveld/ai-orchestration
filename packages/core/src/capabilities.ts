@@ -66,12 +66,7 @@ export class CapabilitySet {
 export type ConsumptionModel = 'api-usage' | 'subscription' | 'local' | 'free'
 
 export type AuthenticationKind =
-  | 'api-key'
-  | 'oauth'
-  | 'device-code'
-  | 'cli-session'
-  | 'cloud-credentials'
-  | 'none'
+  'api-key' | 'oauth' | 'device-code' | 'cli-session' | 'cloud-credentials' | 'none'
 
 /** Static identity metadata every provider exposes. */
 export interface ProviderInfo {
