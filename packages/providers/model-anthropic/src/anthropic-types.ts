@@ -75,12 +75,7 @@ export interface AnthropicRequestBody {
 }
 
 export type AnthropicStopReason =
-  | 'end_turn'
-  | 'max_tokens'
-  | 'stop_sequence'
-  | 'tool_use'
-  | 'refusal'
-  | null
+  'end_turn' | 'max_tokens' | 'stop_sequence' | 'tool_use' | 'refusal' | null
 
 export interface AnthropicUsage {
   readonly input_tokens: number

@@ -54,12 +54,7 @@ export interface OpenAiRequestBody {
 }
 
 export type OpenAiFinishReason =
-  | 'stop'
-  | 'tool_calls'
-  | 'length'
-  | 'content_filter'
-  | 'function_call'
-  | null
+  'stop' | 'tool_calls' | 'length' | 'content_filter' | 'function_call' | null
 
 export interface OpenAiUsage {
   readonly prompt_tokens: number

@@ -197,12 +197,7 @@ export interface Identity {
 }
 
 export type WorkRelationshipKind =
-  | 'blocks'
-  | 'blocked-by'
-  | 'relates-to'
-  | 'parent-of'
-  | 'child-of'
-  | 'duplicates'
+  'blocks' | 'blocked-by' | 'relates-to' | 'parent-of' | 'child-of' | 'duplicates'
 
 export interface WorkRelationship {
   readonly kind: WorkRelationshipKind
@@ -238,12 +233,7 @@ export interface WorkItem {
 export type ConsumptionModel = 'api-usage' | 'subscription' | 'local' | 'free'
 
 export type AuthenticationKind =
-  | 'api-key'
-  | 'oauth'
-  | 'device-code'
-  | 'cli-session'
-  | 'cloud-credentials'
-  | 'none'
+  'api-key' | 'oauth' | 'device-code' | 'cli-session' | 'cloud-credentials' | 'none'
 
 export interface ProviderInfo {
   readonly id: string

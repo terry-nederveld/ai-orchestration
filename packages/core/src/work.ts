@@ -14,12 +14,7 @@ export interface Identity {
 }
 
 export type WorkRelationshipKind =
-  | 'blocks'
-  | 'blocked-by'
-  | 'relates-to'
-  | 'parent-of'
-  | 'child-of'
-  | 'duplicates'
+  'blocks' | 'blocked-by' | 'relates-to' | 'parent-of' | 'child-of' | 'duplicates'
 
 export interface WorkRelationship {
   readonly kind: WorkRelationshipKind

@@ -32,8 +32,7 @@ import { buildJql } from './jql.js'
 import { mapIssueToWorkItem, SEARCH_FIELDS, statusToStateInfo } from './mapping.js'
 
 export type JiraDataCenterCredentials =
-  | { readonly pat: string }
-  | { readonly username: string; readonly password: string }
+  { readonly pat: string } | { readonly username: string; readonly password: string }
 
 export interface JiraDataCenterWorkProviderOptions {
   /** Full base URL, e.g. `https://jira.company.com`. */
