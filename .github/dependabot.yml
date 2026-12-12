@@ -18,6 +18,12 @@ updates:
         update-types:
           - minor
           - patch
+      # One PR per run for majors across every workspace package, so a
+      # toolchain bump (typescript, vitest, ...) lands as a single
+      # repo-wide upgrade instead of one PR per package.
+      npm-major:
+        update-types:
+          - major
     ignore:
       # TypeScript 7's native compiler does not yet resolve @types/node
       # globals under our NodeNext + composite build and its --build mode
